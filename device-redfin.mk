@@ -36,7 +36,8 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/compression_wit
 LOCAL_PATH := device/google/redfin
 
 PRODUCT_SOONG_NAMESPACES += \
-    device/google/redfin
+    device/google/redfin \
+    hardware/qcom/wlan/legacy
 
 DEVICE_PACKAGE_OVERLAYS += device/google/redfin/redfin/overlay
 
@@ -246,3 +247,6 @@ endif
 # Workaround for prebuilt Qualcomm neural network HAL
 PRODUCT_PACKAGES += \
     libprotobuf-cpp-full-3.9.1-vendorcompat
+
+PRODUCT_PACKAGES += \
+    NfcOverlayRedfin
